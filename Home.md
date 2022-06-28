@@ -1,0 +1,5 @@
+# Projeto de Spring boot de uma loja de Magic 🧙 
+
+1) Tutorial de [construção de um projeto Spring do zero com Intellij](criacao)
+2) Explicação do projeto [REST](rest)
+3) Apresentação inicial da [primeira construção](first_build)
